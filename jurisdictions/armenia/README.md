@@ -18,6 +18,11 @@ company pays or sells abroad (double tax treaties, VAT on foreign services).
 1. **ARLIS** (https://www.arlis.am) is the primary source for every rule. Search by Armenian
    title first (fallback English/Russian). Act pages: `arlis.am/hy/acts/<id>` (official) and
    `arlis.am/en/acts/<id>` (translation). Fetch the page; never rely on remembered text.
+   Fetching an ARLIS act page shows no list of versions, and an older act id can open an old
+   version of the law. Instead, download the full text with `arlis.am/hy/acts/<id>/download/act`,
+   convert it with pdftotext, and read its status line. Use the version whose status says
+   «Գործում է (<date>–մինչ օրս)» ("in force since <date> to today"). Record that date as the
+   version seen.
 2. **Status block:** in force / lost force / partly in force; the date of the edition you are
    reading; the list of amending acts; transitional provisions ("see Article N").
 3. **Timing:** Tax Code amendments very often take effect on **1 January** or **1 July**. Check

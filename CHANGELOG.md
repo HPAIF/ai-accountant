@@ -4,6 +4,12 @@ All notable changes to the AI accountant. Versions follow semver: **patch** = wo
 source updates · **minor** = new skill, new jurisdiction pack, new workspace file (with a
 migration note for `setup` upgrade mode) · **major** = breaking change to the workspace contract.
 
+## 0.2.6 — 2026-11-29
+- Armenia pack: how to find the in-force edition on ARLIS (download the act PDF, read the status
+  line «Գործում է (…–մինչ օրս)»).
+- Armenia research agenda: P1-9 software/SaaS income — service vs royalty classification.
+- log-job: take the next ID from the file (highest existing + 1) right before writing.
+
 ## 0.2.5 — 2026-11-28
 - Shorter replies: chat answers are about 5 lines by default (answer first, no headings, at most
   3 bullets, no report of housekeeping). The full answer format is for memos and full analyses;
