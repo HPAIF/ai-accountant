@@ -12,7 +12,9 @@ start with `ai-team/`.
 1. **Journal** — append to `history/journal.md` with the next J-number in the format at the top of
    that file (request, done, outputs, relied on + verification dates, registered IDs, follow-ups).
 2. **Obligations** — every new deadline, filing or recommended action → new row in
-   `history/obligations.md` (exact table format, `YYYY-MM-DD` or `—`). Finished → status `done` +
+   `history/obligations.md` (exact table format, `YYYY-MM-DD` or `—`). Take the next ID from the
+   file itself (highest existing + 1, found with grep) right before writing, never from memory.
+   Apply the same rule to J-, D-, L- and register IDs. Finished → status `done` +
    date in the last column.
 3. **Decisions** — founder chose something (regime, policy, treatment, accepting a risk) →
    `history/decisions.md` with options, reasons, sources, review trigger.
